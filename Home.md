@@ -4,7 +4,7 @@ Check out our most popular [Android Native Pro](https://github.com/StansAssets/c
 ## What problems are we solving?
 When Unity developer is trying to make an Android Native plugin he will face the same well-known problems and the goal for this product is to provide solutions and describe best particles for the most common issues you might have while working on your very own Android Native plugin for Unity.
 Let us know if you need some specific features or you feel like something is missing in this package.
-* Handle Android Plugin's Callback in Unity3d without SendUnityMessage
-* Send Texture2D from Unity the native code.
-* Send image from the native code to Unity.
-* AndroidLogger Utility
+* [Handle Android Plugin's Callback in Unity3d without SendUnityMessage.](https://github.com/StansAssets/com.stansassest.unity.android/wiki/Handle-Android-Plugin's-Callback-in-Unity3d-without-SendUnityMessage)
+* [Send Texture2D from Unity the native code.](https://github.com/StansAssets/com.stansassest.unity.android/wiki/Send-Texture2D-from-Unity-the-native-code)
+* [Send image from the native code to Unity.] (https://github.com/StansAssets/com.stansassest.unity.android/wiki/Send-image-from-the-native-code-to-Unity)
+* [AndroidLogger Utility.](https://github.com/StansAssets/com.stansassest.unity.android/wiki/AndroidLogger-Utility)
